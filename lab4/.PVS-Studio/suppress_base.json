@@ -1,0 +1,21 @@
+{
+  "warnings": [
+    {
+      "FileName": "",
+      "ErrorCode": "",
+      "Message": "Failed to run PVS-Studio Java analyzer core (return code -_). Please contact us at \u0027https:",
+      "CodePrev": 0,
+      "CodeCurrent": 0,
+      "CodeNext": 0
+    },
+    {
+      "FileName": "",
+      "ErrorCode": "V015",
+      "Message": "All analyzer messages were filtered out or marked as false positive. Use filter buttons or \u0027Don\u0027t Check Files\u0027 settings to enable message display.",
+      "CodePrev": 0,
+      "CodeCurrent": 0,
+      "CodeNext": 0
+    }
+  ],
+  "version": 1
+}
